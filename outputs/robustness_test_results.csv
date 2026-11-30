@@ -1,0 +1,8 @@
+test_case,expected_status,actual_status,passed
+Valid borrower,200,200,True
+Optional fields as null,200,200,True
+Optional fields omitted,200,200,True
+Negative age,422,422,True
+Unexpected feature,422,422,True
+Missing required feature,422,422,True
+Incorrect data type,422,422,True
