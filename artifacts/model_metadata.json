@@ -1,0 +1,22 @@
+{
+    "project": "Credit Risk Assessment and Loan Delinquency Prediction",
+    "model_name": "XGBoost",
+    "target_column": "SeriousDlqin2yrs",
+    "classification_threshold": 0.7920353412628174,
+    "features": [
+        "RevolvingUtilizationOfUnsecuredLines",
+        "age",
+        "NumberOfTime30-59DaysPastDueNotWorse",
+        "DebtRatio",
+        "MonthlyIncome",
+        "NumberOfOpenCreditLinesAndLoans",
+        "NumberOfTimes90DaysLate",
+        "NumberRealEstateLoansOrLines",
+        "NumberOfTime60-89DaysPastDueNotWorse",
+        "NumberOfDependents"
+    ],
+    "random_state": 42,
+    "train_size": 105000,
+    "validation_size": 22500,
+    "test_size": 22500
+}
